@@ -1,0 +1,206 @@
+{
+ "campaign": [
+  {
+   "number": 1,
+   "name": "The Pawn Flood",
+   "text": "2 rooks against 16 pawns. Your original idea, and the first taste of being outnumbered."
+  },
+  {
+   "number": 2,
+   "name": "The Queen Unleashed",
+   "text": "One queen against 16 pawns. Every move should leave a body behind."
+  },
+  {
+   "number": 3,
+   "name": "Regicide",
+   "text": "New goal: kill the king hiding behind 16 pawns. Ignore the crowd and find him."
+  },
+  {
+   "number": 4,
+   "name": "Twin Queens",
+   "text": "Two or three queens tear through a full pawn army."
+  },
+  {
+   "number": 5,
+   "name": "The Knight Swarm",
+   "text": "Two queens against a swarm of knights that can jump anywhere."
+  },
+  {
+   "number": 6,
+   "name": "Small Soldiers",
+   "text": "One rook, one bishop and one knight against 16 pawns and their king. No queen, no excuses."
+  },
+  {
+   "number": 7,
+   "name": "Towers on the Hunt",
+   "text": "Rooks lead small strike teams into a sea of pawns."
+  },
+  {
+   "number": 8,
+   "name": "Queen and Tower",
+   "text": "A queen and a rook against 10 knights and their king."
+  },
+  {
+   "number": 9,
+   "name": "Horse Storm",
+   "text": "Your knights against rooks and pawn hordes. The weak attack the strong."
+  },
+  {
+   "number": 10,
+   "name": "War of the Queens",
+   "text": "3 queens against 8 queens. One quiet move and you are finished."
+  },
+  {
+   "number": 11,
+   "name": "Stampede",
+   "text": "16 knights and a king. They jump over everything, so no line is ever safe."
+  },
+  {
+   "number": 12,
+   "name": "Bishops vs Elephants",
+   "text": "Bishops and a queen against up to 10 rooks, the elephants of the board."
+  },
+  {
+   "number": 13,
+   "name": "The Diagonal Legion",
+   "text": "16 bishops protect their king. Every diagonal is deadly."
+  },
+  {
+   "number": 14,
+   "name": "Surrounded",
+   "text": "You start in the middle. Enemy rooks stand all around you."
+  },
+  {
+   "number": 15,
+   "name": "Rook Assault",
+   "text": "Four rooks storm a fortress of 12 bishops."
+  },
+  {
+   "number": 16,
+   "name": "Three Towers",
+   "text": "Three rooks crash into 16 pawns."
+  },
+  {
+   "number": 17,
+   "name": "The Mixed Army",
+   "text": "Rooks, bishops and knights fight together against your small elite squad."
+  },
+  {
+   "number": 18,
+   "name": "Encircled",
+   "text": "12 rooks form a ring around two queens. Attack is the only escape."
+  },
+  {
+   "number": 19,
+   "name": "Steel Storm",
+   "text": "Three queens against the heaviest armies on the board."
+  },
+  {
+   "number": 20,
+   "name": "Sixteen Elephants",
+   "text": "3 queens against 16 rooks and their king. The final war."
+  }
+ ],
+ "practice": [
+  {
+   "number": 1,
+   "name": "The Lone Rook",
+   "text": "Rooks slide in straight lines. Learn to reach pawns safely and attack from the side or from behind."
+  },
+  {
+   "number": 2,
+   "name": "The Bishops",
+   "text": "Bishops only travel on diagonals and can never leave their colour. Some pawns can only be taken after they step onto it."
+  },
+  {
+   "number": 3,
+   "name": "The Lone Knight",
+   "text": "The knight jumps and always changes square colour. Plan two jumps ahead, because the pawns will not wait."
+  },
+  {
+   "number": 4,
+   "name": "The Queen Alone",
+   "text": "The strongest piece on the board, with too many tempting choices. The right capture matters more than the first capture."
+  },
+  {
+   "number": 5,
+   "name": "Twin Rooks",
+   "text": "Two rooks protect each other and share the work. This is the idea that started Chess War."
+  },
+  {
+   "number": 6,
+   "name": "Twin Bishops",
+   "text": "Together they cover both colours, but each has its own half of the job."
+  },
+  {
+   "number": 7,
+   "name": "Twin Knights",
+   "text": "Slow but tricky. Coordinate both horses so no pawn slips past."
+  },
+  {
+   "number": 8,
+   "name": "Rook and Bishop",
+   "text": "Straight lines and diagonals together. Decide which piece should chase and which should wait."
+  },
+  {
+   "number": 9,
+   "name": "Hunt the King",
+   "text": "New goal: checkmate the enemy king. Pawns no longer have to be captured, so do not get distracted."
+  },
+  {
+   "number": 10,
+   "name": "Rook and Knight",
+   "text": "The rook controls, the knight surprises. One loose move lets a pawn run."
+  },
+  {
+   "number": 11,
+   "name": "The Guarded King",
+   "text": "Checkmate again, but now the king has bodyguards that can block, capture and fight back."
+  },
+  {
+   "number": 12,
+   "name": "Minor Pieces",
+   "text": "No rooks and no queen. Bishops and knights must win with teamwork."
+  },
+  {
+   "number": 13,
+   "name": "Pawns of Your Own",
+   "text": "Your own pawns join the war. Promote one at the right moment and the battle turns."
+  },
+  {
+   "number": 14,
+   "name": "The Queen's Escort",
+   "text": "A queen with a bishop or knight. The escort often has the most important move."
+  },
+  {
+   "number": 15,
+   "name": "The King Marches",
+   "text": "Your own king is on the board. He can fight, but he may never step into check."
+  },
+  {
+   "number": 16,
+   "name": "Enemy Cavalry",
+   "text": "The enemy now has knights. Their forks can undo a perfect plan in one jump."
+  },
+  {
+   "number": 17,
+   "name": "Enemy Bishops",
+   "text": "Long diagonals are dangerous now. Check every line before you land."
+  },
+  {
+   "number": 18,
+   "name": "Enemy Rooks",
+   "text": "The enemy has heavy weapons. Remove them, or use their forced moves against them."
+  },
+  {
+   "number": 19,
+   "name": "The Grand Army",
+   "text": "Three strong pieces against a mixed army. Every move must capture, threaten or prepare."
+  },
+  {
+   "number": 20,
+   "name": "The Last War",
+   "text": "Everything you have learned, with no room for mistakes."
+  }
+ ]
+}
